@@ -4,7 +4,7 @@
 - Based in Bari 📍
 - Robotics :mechanical_arm: and sports :person_fencing: passionate
 - Always learning :man_technologist:
-- Currently learning: Python <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="20" height="20"/> - Rust <img src="https://www.rust-lang.org/logos/rust-logo-16x16.png" title="Rust" alt="Rust" width="20" height="20"/>
+<!-- - Currently learning: Python <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="20" height="20"/> - Rust <img src="https://www.rust-lang.org/logos/rust-logo-16x16.png" title="Rust" alt="Rust" width="20" height="20"/>-->
 - CyberChallenge 2022/2023 [POLIBA]
 - I use Arch, btw <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="20" height="20"/>
 
@@ -45,11 +45,12 @@
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=beef-e&theme=tokyonight_duo&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
 ---
-
+<!--
 #### Reach me out!
 - <img src="https://logodownload.org/wp-content/uploads/2017/11/discord-logo-1-1.png" title="Discord" alt="Discord" width="15" height="15"/> &nbsp; Add me on Discord: @beef_e
 - <img src="https://github.com/devicons/devicon/blob/master/icons/twitter/twitter-original.svg" title="Twitter" alt="Twitter" width="15" height="15"/> &nbsp; Follow me on Twitter: @Beef_E_
 - <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/1200px-Telegram_2019_Logo.svg.png" title="Telegram" alt="Telegram" width="15" height="15"/> &nbsp; Write me on Telegram: @Jbeef_e
+-->
 
 <!--
 **beef-e/beef-e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
